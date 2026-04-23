@@ -1,2 +1,2 @@
-# job-company-scoring-tool
+# 企業マッチ度分析ツール
 就活用企業比較スコアリングツール
